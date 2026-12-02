@@ -1,20 +1,28 @@
-# ROS 2 ASIMO-style Walker
+<h1 align="center">ROS 2 ASIMO-style Walker</h1>
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![ROS 2 Humble](https://img.shields.io/badge/ROS_2-Humble-22314E.svg)](https://docs.ros.org/en/humble/)
-[![Controller checks](https://github.com/AstonDky/ros2-asimo-walker/actions/workflows/checks.yml/badge.svg)](https://github.com/AstonDky/ros2-asimo-walker/actions/workflows/checks.yml)
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
+  <a href="https://docs.ros.org/en/humble/"><img src="https://img.shields.io/badge/ROS_2-Humble-22314E.svg" alt="ROS 2 Humble"></a>
+  <a href="https://github.com/AstonDky/ros2-asimo-walker/actions/workflows/checks.yml"><img src="https://github.com/AstonDky/ros2-asimo-walker/actions/workflows/checks.yml/badge.svg" alt="Controller checks"></a>
+</p>
 
-[中文](README.zh-CN.md) · [Code walkthrough](tutorial/asimo_walker_code_reading_guide.md) · [Contributing](CONTRIBUTING.md)
+<p align="center" id="demonstration">
+  <a href="https://github.com/AstonDky/ros2-asimo-walker/releases/download/v0.1.0/asimo-montage.mp4"><img src="docs/media/asimo-montage.gif" width="640" alt="Four-panel Asti simulation preview: forward, backward, turning and standing waist yaw"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/AstonDky/ros2-asimo-walker/releases/download/v0.1.0/asimo-montage.mp4">Watch or download the 10-second MP4</a> · <a href="docs/media/README.md">Clip source and timings</a>
+</p>
+
+<p align="center">
+  <a href="README.zh-CN.md">中文</a> · <a href="tutorial/asimo_walker_code_reading_guide.md">Code walkthrough</a> · <a href="CONTRIBUTING.md">Contributing</a>
+</p>
+
+## Overview
 
 A modular biped walking controller for the **Asti model in CoppeliaSim**, built with ROS 2 and Python. Keyboard requests select a motion profile; the controller plans footsteps, shifts the body toward a support reference, generates swing trajectories, solves leg inverse kinematics, and applies orientation feedback before publishing joint targets.
 
 This is a simulation and learning project. “ASIMO-style” describes its inspiration; it is not Honda ASIMO software or an implementation of Honda’s controller.
-
-## Demonstration
-
-<a href="https://github.com/AstonDky/ros2-asimo-walker/releases/download/v0.1.0/asimo-montage.mp4"><img src="docs/media/asimo-montage.gif" width="640" alt="Four-panel Asti simulation preview: forward, backward, turning and standing waist yaw"></a>
-
-[Watch or download the 10-second MP4](https://github.com/AstonDky/ros2-asimo-walker/releases/download/v0.1.0/asimo-montage.mp4) · [Clip source and timings](docs/media/README.md)
 
 The four panels show forward, backward, turning and standing waist-yaw motions from **different moments of one existing recording**, not synchronized experiments. Labels indicate playback speed, not measured walking performance. This preview is an edit of the existing simulation footage; no new simulation result is implied.
 

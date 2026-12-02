@@ -1,20 +1,28 @@
-# ROS 2 ASIMO-style Walker
+<h1 align="center">ROS 2 ASIMO-style Walker</h1>
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![ROS 2 Humble](https://img.shields.io/badge/ROS_2-Humble-22314E.svg)](https://docs.ros.org/en/humble/)
-[![Controller checks](https://github.com/AstonDky/ros2-asimo-walker/actions/workflows/checks.yml/badge.svg)](https://github.com/AstonDky/ros2-asimo-walker/actions/workflows/checks.yml)
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT"></a>
+  <a href="https://docs.ros.org/en/humble/"><img src="https://img.shields.io/badge/ROS_2-Humble-22314E.svg" alt="ROS 2 Humble"></a>
+  <a href="https://github.com/AstonDky/ros2-asimo-walker/actions/workflows/checks.yml"><img src="https://github.com/AstonDky/ros2-asimo-walker/actions/workflows/checks.yml/badge.svg" alt="Controller checks"></a>
+</p>
 
-[English](README.md) · [完整代码导读](tutorial/asimo_walker_code_reading_guide.md) · [参与贡献](CONTRIBUTING.md)
+<p align="center" id="演示">
+  <a href="https://github.com/AstonDky/ros2-asimo-walker/releases/download/v0.1.0/asimo-montage.mp4"><img src="docs/media/asimo-montage.gif" width="640" alt="Asti 仿真四格预览：前进、后退、转向和站立扭腰"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/AstonDky/ros2-asimo-walker/releases/download/v0.1.0/asimo-montage.mp4">观看或下载 10 秒 MP4</a> · <a href="docs/media/README.md">片段来源与时间</a>
+</p>
+
+<p align="center">
+  <a href="README.md">English</a> · <a href="tutorial/asimo_walker_code_reading_guide.md">完整代码导读</a> · <a href="CONTRIBUTING.md">参与贡献</a>
+</p>
+
+## 项目简介
 
 这是一个基于 **ROS 2、Python 和 CoppeliaSim Asti 模型**的双足行走控制项目。键盘指令选择运动参数，控制器依次完成落脚点规划、支撑重心转移、摆腿轨迹、腿部逆运动学和姿态反馈补偿，再向仿真机器人发布关节目标。
 
 项目用于仿真实验与学习。“ASIMO-style”描述项目的设计参考，不代表本田 ASIMO 的软件或原厂控制器实现。
-
-## 演示
-
-<a href="https://github.com/AstonDky/ros2-asimo-walker/releases/download/v0.1.0/asimo-montage.mp4"><img src="docs/media/asimo-montage.gif" width="640" alt="Asti 仿真四格预览：前进、后退、转向和站立扭腰"></a>
-
-[观看或下载 10 秒 MP4](https://github.com/AstonDky/ros2-asimo-walker/releases/download/v0.1.0/asimo-montage.mp4) · [片段来源与时间](docs/media/README.md)
 
 四格分别展示前进、后退、转向和站立扭腰，取自**同一份既有录像的不同时段**，并非同步进行的实验。图中速度标签表示播放倍速，不是实测行走速度。预览仅对已有仿真录像作剪辑，没有增加新的仿真结果。
 
