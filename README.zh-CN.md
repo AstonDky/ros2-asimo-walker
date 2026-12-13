@@ -7,11 +7,7 @@
 </p>
 
 <p align="center" id="演示">
-  <a href="https://github.com/AstonDky/ros2-asimo-walker/releases/download/v0.1.0/asimo-montage.mp4"><img src="docs/media/asimo-montage.gif" width="640" alt="Asti 仿真四格预览：前进、后退、转向和站立扭腰"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/AstonDky/ros2-asimo-walker/releases/download/v0.1.0/asimo-montage.mp4">观看或下载 10 秒 MP4</a> · <a href="docs/media/README.md">片段来源与时间</a>
+  <img src="docs/media/asimo-montage.gif" width="640" alt="Asti 仿真四格预览：前进、后退、转向和站立扭腰">
 </p>
 
 <p align="center">
@@ -24,7 +20,7 @@
 
 项目用于仿真实验与学习。“ASIMO-style”描述项目的设计参考，不代表本田 ASIMO 的软件或原厂控制器实现。
 
-四格分别展示前进、后退、转向和站立扭腰，取自**同一份既有录像的不同时段**，并非同步进行的实验。图中速度标签表示播放倍速，不是实测行走速度。预览仅对已有仿真录像作剪辑，没有增加新的仿真结果。
+四格分别展示前进、后退、转向和站立扭腰，取自[**同一份既有录像的不同时段**](docs/media/README.md)，并非同步进行的实验。图中速度标签表示播放倍速，不是实测行走速度。预览仅对已有仿真录像作剪辑，没有增加新的仿真结果。
 
 ## 安装与运行
 

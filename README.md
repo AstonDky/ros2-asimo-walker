@@ -7,11 +7,7 @@
 </p>
 
 <p align="center" id="demonstration">
-  <a href="https://github.com/AstonDky/ros2-asimo-walker/releases/download/v0.1.0/asimo-montage.mp4"><img src="docs/media/asimo-montage.gif" width="640" alt="Four-panel Asti simulation preview: forward, backward, turning and standing waist yaw"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/AstonDky/ros2-asimo-walker/releases/download/v0.1.0/asimo-montage.mp4">Watch or download the 10-second MP4</a> · <a href="docs/media/README.md">Clip source and timings</a>
+  <img src="docs/media/asimo-montage.gif" width="640" alt="Four-panel Asti simulation preview: forward, backward, turning and standing waist yaw">
 </p>
 
 <p align="center">
@@ -24,7 +20,7 @@ A modular biped walking controller for the **Asti model in CoppeliaSim**, built 
 
 This is a simulation and learning project. “ASIMO-style” describes its inspiration; it is not Honda ASIMO software or an implementation of Honda’s controller.
 
-The four panels show forward, backward, turning and standing waist-yaw motions from **different moments of one existing recording**, not synchronized experiments. Labels indicate playback speed, not measured walking performance. This preview is an edit of the existing simulation footage; no new simulation result is implied.
+The four panels show forward, backward, turning and standing waist-yaw motions from [**different moments of one existing recording**](docs/media/README.md), not synchronized experiments. Labels indicate playback speed, not measured walking performance. This preview is an edit of the existing simulation footage; no new simulation result is implied.
 
 ## Getting started
 
